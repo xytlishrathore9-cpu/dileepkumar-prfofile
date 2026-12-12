@@ -1,42 +1,86 @@
 # Hi, I'm Dileep Kumar 👋
 
-### IT Student | AI & ML Enthusiast | Python Developer
+### Cybersecurity Enthusiast | Ethical Hacking Learner | IT Student
 
 Welcome to my GitHub profile!
 
-I'm an Information Technology student passionate about learning, building, and exploring technology.
+I'm an Information Technology student passionate about Cybersecurity, Ethical Hacking, Computer Networking, Linux, and Python.
 
-## 🚀 Interests
-- Artificial Intelligence & Machine Learning
-- Generative AI & AI Agents
-- Python Development
-- Cybersecurity & Ethical Hacking
-- Computer Networking
-- Web Development
+My goal is to develop practical cybersecurity skills, build useful security tools, and contribute to a safer digital world.
 
-## 🛠️ Technologies & Tools
+---
+
+## 🛡️ About Me
+
+- 🎓 Information Technology Student
+- 🔐 Learning Ethical Hacking & Cybersecurity
+- 🌐 Interested in Computer Networking
+- 🐍 Exploring Python for Security Automation
+- 🐧 Practicing Linux and Kali Linux
+- 🚀 Building practical cybersecurity projects
+- 📚 Always learning and improving
+
+## 💻 Technical Skills & Tools
+
+### Programming
 - Python
-- C++
-- HTML & CSS
-- Git & GitHub
-- VS Code
+
+### Operating Systems
+- Linux
 - Kali Linux
+- Windows
+
+### Networking
+- TCP/IP
+- DNS
+- HTTP/HTTPS
 - Cisco Packet Tracer
 
-## 📌 Current Projects
-- CareBridge AI
-- AI-powered applications
-- Python projects
-- Networking Labs
+### Cybersecurity Tools
+- Nmap
+- Wireshark
+- Burp Suite
+- John the Ripper
 
-## 🎯 My Goals
-- Build real-world AI applications
-- Improve programming skills
-- Learn cybersecurity
-- Contribute to open-source projects
+### Development Tools
+- VS Code
+- Git
+- GitHub
 
-## 🤝 Let's Connect
+## 🚀 Featured Projects
+
+| Project | Description |
+|---|---|
+| Cybersecurity Journey | My cybersecurity learning documentation |
+| Python Security Tools | Educational Python security projects |
+| Networking Labs | Networking practicals and experiments |
+| Linux Notes | Linux commands and documentation |
+| Web Security Labs | Authorized web security practice |
+
+## 📚 Currently Learning
+
+- Networking Fundamentals
+- Linux Administration
+- Ethical Hacking Fundamentals
+- Web Application Security
+- Python Programming
+- Vulnerability Assessment
+
+## 🎯 2027 Goals
+
+- Build practical cybersecurity projects.
+- Improve networking and Linux skills.
+- Learn penetration testing in authorized labs.
+- Develop Python automation tools.
+- Contribute to open-source projects.
+
+## 🤝 Connect With Me
+
+- GitHub: https://github.com/dileepkumar
 - LinkedIn: Add your LinkedIn URL
-- GitHub: Follow my projects
 
-**Learn, Build, Secure and Grow.**
+---
+
+### Learn • Build • Secure • Grow
+
+*Building my cybersecurity journey one project at a time.*
